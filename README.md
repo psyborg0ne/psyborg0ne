@@ -22,9 +22,9 @@ I've published a few mods over on [mod.io](https://mod.io/u/psyborg0ne/), stats 
 
 | 💾 Overall Downloads | 👥 Subscribers | 👍 Positive | 👎 Negative | % Positive |
 |------------|-------------|------------|--------------|----------------|
-| 4733 | 1347 | 43 | 0 | 100 |
+| 4757 | 1358 | 43 | 0 | 100 |
 
-_Last updated: 2026-12-07 05:20 UTC_
+_Last updated: 2026-12-14 11:40 UTC_
 <!-- MODIO:END -->
  
 
